@@ -170,6 +170,7 @@ enum RecurringEngine {
 
 // MARK: - Spese abituali
 
+@MainActor
 extension QuickExpense {
     @discardableResult
     func record(amountCents: Int, defaultAccount: Account?, context: ModelContext) -> Movement? {

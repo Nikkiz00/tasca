@@ -6,3 +6,4 @@ Payload/
 *.log
 .DS_Store
 xcuserdata/
+dist/
